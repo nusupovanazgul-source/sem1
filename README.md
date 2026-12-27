@@ -1,2 +1,1 @@
-# sem1
-sem1
+index.html
